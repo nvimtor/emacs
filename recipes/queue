@@ -1,0 +1,1 @@
+(queue :fetcher github :repo "nvimtor/queue.el")

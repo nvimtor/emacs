@@ -1,0 +1,1 @@
+(mwr :fetcher github :repo "nvimtor/mwr.el")

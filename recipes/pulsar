@@ -1,0 +1,1 @@
+(pulsar :fetcher github :repo "protesilaos/pulsar")

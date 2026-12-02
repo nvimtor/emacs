@@ -1,0 +1,1 @@
+(claude-code-ide :fetcher github :repo "parsnips/claude-code-ide.el")

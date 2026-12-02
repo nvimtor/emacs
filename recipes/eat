@@ -1,0 +1,1 @@
+(eat :fetcher git :url "https://codeberg.org/akib/emacs-eat.git" :files (:defaults "term" "terminfo" "*.texi" "*.ti"))

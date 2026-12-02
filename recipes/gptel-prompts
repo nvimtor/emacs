@@ -1,0 +1,1 @@
+(gptel-prompts :fetcher github :repo "jwiegley/gptel-prompts")
